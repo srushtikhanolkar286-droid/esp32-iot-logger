@@ -46,7 +46,7 @@ void loop() {
   Serial.println(" %");
 
   if (WiFi.status() == WL_CONNECTED) {
-    digitalWrite(LED_PIN, HIGH);   // LED on while sending
+    digitalWrite(LED_PIN, HIGH); 
 
     HTTPClient http;
     String url = "http://api.thingspeak.com/update?api_key=" + String(apiKey) +
@@ -68,5 +68,5 @@ void loop() {
     Serial.println("Wi-Fi disconnected!");
   }
 
-  delay(20000);   // free ThingSpeak accepts roughly one update per 15 seconds
+  delay(20000); 
 }
